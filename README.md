@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Farhad Salehi
+# 👋 Hi, I'm Farhad
 
 💻 **Senior .NET Backend Engineer**
 🚀 Building scalable, high-performance backend systems
