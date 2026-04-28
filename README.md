@@ -1,87 +1,70 @@
-# 👋 Hi, I'm Farhad
+# 👋 Hey, I'm Farhad
 
-💻 **Senior .NET Backend Engineer**
-🚀 Building scalable, high-performance backend systems
-
----
-
-## 🧠 About Me
-
-Senior Backend Engineer with 10+ years of experience building scalable, reliable backend systems in **finance, ERP, and healthcare** domains.
-
-I specialize in designing and implementing robust systems using **.NET, Clean Architecture, and microservices**, with a strong focus on performance, maintainability, and real-world production challenges.
+💻 Senior .NET Backend Engineer with 10+ years of experience
+🏗️ I design and build scalable, production-grade backend systems
 
 ---
 
-## ⚙️ Tech Stack
+## 🚀 About Me
 
-**Backend**
+I'm a backend engineer focused on building **reliable, scalable, and maintainable systems** in real-world domains like **finance, ERP, and healthcare**.
 
-* .NET (Core / 6 / 7 / 8)
-* ASP.NET Core Web API
-* Entity Framework Core / Dapper
+Over the past years, I've designed and delivered backend platforms used by **thousands of users**, including:
 
-**Architecture**
+* A financial platform supporting **3,000+ employees across multiple organizations**
+* A healthcare system serving **200+ medical centers and 5,000+ patients**
+* A platform I co-founded, scaling to **5,000+ users and 200+ stores**
 
-* Clean Architecture
-* Domain-Driven Design (DDD)
-* CQRS + MediatR
-* Microservices
+I enjoy working on complex backend challenges such as:
 
-**Database & Messaging**
+* Designing scalable system architectures
+* Improving performance and reliability
+* Integrating legacy systems
+* Building production-ready microservices
 
-* SQL Server
+---
+
+## 🧰 Technologies & Tools
+
+### Backend & APIs
+
+* C#, .NET Core / ASP.NET Core
+* RESTful API Design
+* Microservices Architecture
+
+### Data & Storage
+
+* SQL Server (Data Modeling, Performance Optimization)
+* Redis (Caching)
 * MongoDB
-* Redis
-* RabbitMQ
 
-**DevOps & Tools**
+### Cloud & DevOps
 
+* Microsoft Azure
+* Azure DevOps (CI/CD Pipelines)
 * Docker
-* Git & GitHub
-* GitHub Actions / CI-CD
+
+### Frontend (Supporting)
+
+* Angular / AngularJS
+* TypeScript
 
 ---
 
-## 📌 Featured Projects
+## 🧠 What I Bring
 
-### 🚖 Kia Backend
-
-Scalable backend system for an online taxi platform
-
-* Built using CQRS and Clean Architecture
-* Integrated Redis for caching and performance optimization
-* Uses MongoDB and SQL Server for hybrid data storage
-
-🔗 https://github.com/FarCodeHub/Kia-Backend
+* Strong experience in **enterprise-scale systems**
+* Ability to **own backend architecture and delivery**
+* Focus on **clean, maintainable, and production-ready code**
+* Experience with **real users, real traffic, and real constraints**
 
 ---
 
-### 🛒 Online Shop (Modular Monolith)
-
-E-commerce system built with modular architecture and DDD principles
-
-* Modular design with clear separation of concerns
-* Focus on maintainability and scalability
-
-🔗 https://github.com/FarCodeHub/OnlineShop
-
----
-
-## 📈 What I Focus On
-
-* Designing **scalable backend architectures**
-* Solving **complex system design challenges**
-* Building **maintainable and production-ready systems**
-* Improving performance using caching and optimization techniques
-
----
-
-## 📫 Contact Me
+## 📫 Contact
 
 * 💼 LinkedIn: https://www.linkedin.com/in/farhadcodehub/
-* 📧 Email: farcodehub@gmail.com
+* 📧 Email: [farcodehub@gmail.com](mailto:farcodehub@gmail.com)
 
 ---
 
-⭐️ *Open to remote backend opportunities and challenging engineering roles*
+⭐️ Open to remote backend opportunities and challenging engineering roles
