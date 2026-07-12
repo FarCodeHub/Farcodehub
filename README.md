@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Farhad
 
-💻 Senior .NET Backend Engineer with 10+ years of experience
+💻 .NET Backend Engineer with 10+ years of experience
 🏗️ I design and build scalable, production-grade backend systems
 
 ---
